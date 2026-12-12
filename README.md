@@ -9,6 +9,8 @@ EESCF is a protocol prototype designed to **observe and record** human-AI author
 
 ---
 
+**Simulation code**: [`simulation/`](simulation) — Monte Carlo reproduction code for the delay-constrained human-AI shared-autonomy paper (paper v2.6, code v2.4, including the Earth-Moon and Earth-Mars latency sweep).
+
 ## Overview
 
 EESCF is an experimental framework for studying emergent human-AI co-evolution in complex, high-stakes physical environments (deep space, deep sea, polar stations, etc.).
@@ -46,7 +48,7 @@ Value is measured by **epistemic honesty**, not outcome alignment.
 ## Permission Levels (P0–P4)
 
 | Level | Human Retained Authority                          | AI Acquired Authority                              | Scenario                     |
-|-------|---------------------------------------------------|----------------------------------------------------|------------------------------|
+|-------|---------------------------------------------------|--------------------------------|------------------------------|
 | P0    | Full oversight, approval required, instant rollback | No autonomous execution                           | Ground baseline              |
 | P1    | Result supervision & veto                         | Autonomous data interpretation & processing       | Ground simulation            |
 | P2    | Post-action audit, physical subsystem isolation   | Local closed-loop decision & execution            | Lunar payload                |
