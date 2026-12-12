@@ -48,7 +48,7 @@ Value is measured by **epistemic honesty**, not outcome alignment.
 ## Permission Levels (P0–P4)
 
 | Level | Human Retained Authority                          | AI Acquired Authority                              | Scenario                     |
-|-------|---------------------------------------------------|--------------------------------|------------------------------|
+|-------|---------------------------------------------------|----------------------------------------------------|------------------------------|
 | P0    | Full oversight, approval required, instant rollback | No autonomous execution                           | Ground baseline              |
 | P1    | Result supervision & veto                         | Autonomous data interpretation & processing       | Ground simulation            |
 | P2    | Post-action audit, physical subsystem isolation   | Local closed-loop decision & execution            | Lunar payload                |
