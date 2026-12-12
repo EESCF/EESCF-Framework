@@ -1,0 +1,5 @@
+# EESCF v2.2 simulation - verified on Windows 11, Python 3.13.4, 2026-12-12
+numpy>=2.0
+matplotlib>=3.8
+# numba is optional: without it the code runs in pure Python (same results, much slower)
+numba>=0.61
